@@ -178,7 +178,7 @@ The TCP slot uses the following parameters:
 |---|---|
 | Slot ID | rtu-2 |
 | Device | /dev/modbus-rtu-2 |
-| Baud rate | 9600 |
+| Baud rate | 115200 |
 | Parity | Even |
 | Data bits | 8 |
 | Stop bits | 1 |
