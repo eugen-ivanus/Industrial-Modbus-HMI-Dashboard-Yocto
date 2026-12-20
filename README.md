@@ -1,5 +1,5 @@
 
-# Lightweight Industrial Modbus HMI – Performance Analytics Dashboard – Yocto Operating System
+# Industrial Modbus HMI – Dashboard – Yocto 
 
 A custom embedded Linux operating system built with the Yocto Project for Raspberry Pi 4, featuring a C++ / Qt 6 HMI application for monitoring two Modbus RTU buses and a Modbus TCP endpoint, managing connection lifecycles, and calculating on-demand performance analytics.
 
