@@ -261,3 +261,9 @@ The `.wic.bmap` file contains block mapping information that can be used by comp
 
 The compressed WIC image can be transferred to an SD card after decompression.
 
+Example:
+
+bunzip2 -k core-image-weston-raspberrypi4-64.rootfs.wic.bz2
+
+The resulting .wic image can be written to an SD card using a suitable disk imaging tool.
+
