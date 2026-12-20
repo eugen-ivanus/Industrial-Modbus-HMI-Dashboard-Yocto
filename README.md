@@ -1,7 +1,3 @@
-<img width="4032" height="3024" alt="IMG_5024" src="https://github.com/user-attachments/assets/10541c00-40b0-49e3-b3eb-ed827cb68670" />
-<img width="4032" height="3024" alt="IMG_5025" src="https://github.com/user-attachments/assets/09ec7c3f-7494-4f28-8821-6c7afb297e7e" />
-<img width="4032" height="3024" alt="IMG_5026" src="https://github.com/user-attachments/assets/0774f3cc-7464-4fbf-9dfe-e12a345119bd" />
-<img width="4032" height="3024" alt="IMG_5027" src="https://github.com/user-attachments/assets/59e86f2c-7e33-42db-8571-9eaec2cf4b01" />
 
 # Lightweight Industrial Modbus HMI – Performance Analytics Dashboard – Yocto Operating System
 
@@ -103,3 +99,8 @@ An on-demand analytics readout with a monospace layout, grouped by communication
 | GUI Framework | Qt 6 Widgets |
 | Modbus Communication | libmodbus |
 | Display Interface | HDMI |
+
+<img width="4032" height="3024" alt="IMG_5024" src="https://github.com/user-attachments/assets/10541c00-40b0-49e3-b3eb-ed827cb68670" />
+<img width="4032" height="3024" alt="IMG_5025" src="https://github.com/user-attachments/assets/09ec7c3f-7494-4f28-8821-6c7afb297e7e" />
+<img width="4032" height="3024" alt="IMG_5026" src="https://github.com/user-attachments/assets/0774f3cc-7464-4fbf-9dfe-e12a345119bd" />
+<img width="4032" height="3024" alt="IMG_5027" src="https://github.com/user-attachments/assets/59e86f2c-7e33-42db-8571-9eaec2cf4b01" />
