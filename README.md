@@ -25,8 +25,8 @@ The interface provides a main control window alongside dedicated secondary dialo
 
 **Modbus RTU Bus 2 (`modbusRTU_2`):**
 - Device: `/dev/ttyUSB1`
-- Baud rate: 9600
-- Parity: None (N)
+- Baud rate: 115200
+- Parity: Even (E)
 - Data bits: 8
 - Stop bits: 1
 
