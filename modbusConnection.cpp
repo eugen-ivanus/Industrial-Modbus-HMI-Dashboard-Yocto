@@ -51,8 +51,8 @@ bool modbusConnection::CreateModbusRTU_2() {
     }
     this->modbusRTU_2 = modbus_new_rtu(
     "/dev/ttyUSB1", // name of serial port handle
-    9600,// baud rate of the comunication
-    'N',// parity
+    115200,// baud rate of the comunication
+    'E',// parity
      8,//data bits
      1//stop bits
     );
@@ -70,7 +70,7 @@ bool modbusConnection::CreateModbusRTU_2() {
     }
 
     //slave id
-    if (modbus_set_slave(this->modbusRTU_2,2)==-1) {
+    if (modbus_set_slave(this->modbusRTU_2,3)==-1) {
         qWarning() << "SlaveID Error: ModbusRTU Device NR2";
         CloseModbusRTU_2();
         return false;
