@@ -32,7 +32,7 @@ bool modbusConnection::CreateModbusRTU_1() {
     }
 
     //slave id
-    if (modbus_set_slave(this->modbusRTU_1,1)==-1) {
+    if (modbus_set_slave(this->modbusRTU_1,2)==-1) {
         qWarning() << "SlaveID Error: ModbusRTU Device NR1";
         CloseModbusRTU_1();
         return false;
