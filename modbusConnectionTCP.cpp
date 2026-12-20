@@ -27,7 +27,7 @@ bool modbusConnectionTCP::CreateModbusTCP() {
         return false;
     }
    // slave id
-    if (modbus_set_slave(this->modbusTCP,3)==-1) {
+    if (modbus_set_slave(this->modbusTCP,1)==-1) {
         qWarning() << "SlaveID Error: ModbusTCP Device";
         CloseModbusTCP();
         return false;
